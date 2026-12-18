@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Christmas in New York · Cena di Natale 2026</title>
+<meta name="description" content="Cena di Natale 2026 – New York anni '90. Il menù della serata.">
+<meta property="og:title" content="Christmas in New York '95 · Cena di Natale">
+<meta property="og:description" content="5 portate, vino, cocktail e analcolici. Dress code: Manhattan, 1995.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Special+Elite&family=Permanent+Marker&family=Playfair+Display:ital,wght@0,700;0,900;1,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#0d0b1a; --navy:#16123a; --pink:#ff2e93; --cyan:#19e3ff; --yellow:#ffc928;
+  --red:#d7263d; --green:#12a150; --cream:#f6efdc; --ink:#14121f;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--night);
+  color:var(--cream);
+  font-family:'Special Elite',monospace;
+  line-height:1.5;
+  overflow-x:hidden;
+  background-image:
+    radial-gradient(circle at 20% 0%, rgba(255,46,147,.18), transparent 40%),
+    radial-gradient(circle at 80% 30%, rgba(25,227,255,.14), transparent 45%);
+}
+/* grain / scanlines */
+body::after{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:50;
+  background:repeating-linear-gradient(0deg, rgba(0,0,0,.18) 0 1px, transparent 1px 3px);
+  mix-blend-mode:multiply;opacity:.5;
+}
+.wrap{max-width:860px;margin:0 auto;padding:0 18px}
+
+/* taxi stripe */
+.checker{height:22px;background:
+  conic-gradient(var(--ink) 25%, var(--yellow) 0 50%, var(--ink) 0 75%, var(--yellow) 0) 0 0/22px 22px;}
+
+/* HERO */
+header{position:relative;text-align:center;padding:56px 18px 0;overflow:hidden}
+.skyline{display:block;width:100%;max-width:900px;margin:34px auto 0;height:auto}
+.eyebrow{font-family:'Bungee',cursive;letter-spacing:.3em;color:var(--cyan);font-size:.8rem;
+  text-shadow:0 0 8px var(--cyan)}
+h1{font-family:'Bungee',cursive;font-weight:400;line-height:.95;margin:14px 0 6px;
+  font-size:clamp(2.6rem,11vw,6rem);color:#fff;
+  text-shadow:0 0 6px #fff,0 0 18px var(--pink),0 0 38px var(--pink),0 0 70px var(--pink);
+  animation:flicker 6s infinite}
+h1 span{display:block;color:var(--yellow);
+  text-shadow:0 0 6px #fff,0 0 18px var(--yellow),0 0 40px #ff8a00}
+@keyframes flicker{
+  0%,18%,22%,62%,64%,100%{opacity:1}
+  20%,63%{opacity:.55}
+}
+.tagline{font-family:'Permanent Marker',cursive;font-size:clamp(1.2rem,4vw,1.8rem);color:var(--pink);
+  transform:rotate(-2deg);margin-top:8px;display:inline-block}
+.ticket{
+  display:inline-block;margin:26px 0 0;padding:12px 22px;background:var(--cream);color:var(--ink);
+  border:3px dashed var(--ink);border-radius:6px;transform:rotate(1.5deg);
+  font-family:'Bungee',cursive;font-size:.95rem;letter-spacing:.06em;
+  box-shadow:6px 6px 0 var(--pink)}
+.ticket small{display:block;font-family:'Special Elite',monospace;font-size:.78rem;letter-spacing:0;margin-top:2px}
+
+/* subway sign */
+.sign{display:flex;align-items:center;gap:14px;margin:46px 0 22px}
+.bullet{flex:none;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;
+  font-family:'Bungee',cursive;font-size:1.6rem;color:#fff;border:3px solid #fff}
+.b1{background:var(--red)} .b2{background:var(--green)} .b3{background:var(--yellow);color:var(--ink)}
+.sign h2{font-family:'Bungee',cursive;font-weight:400;font-size:clamp(1.3rem,5vw,2rem);letter-spacing:.04em}
+
+/* COURSES */
+.course{
+  position:relative;margin:0 0 26px;padding:22px 22px 20px 22px;
+  background:linear-gradient(160deg,#1d1850,#120f2e);
+  border:3px solid var(--cream);border-radius:10px;
+  box-shadow:8px 8px 0 rgba(255,46,147,.85);
+}
+.course:nth-of-type(even){box-shadow:8px 8px 0 rgba(25,227,255,.8)}
+.num{
+  position:absolute;top:-22px;left:16px;background:var(--yellow);color:var(--ink);
+  font-family:'Bungee',cursive;padding:4px 14px;border-radius:4px;font-size:.95rem;
+  transform:rotate(-3deg);border:3px solid var(--ink)}
+.course h3{font-family:'Playfair Display',serif;font-weight:900;font-size:clamp(1.6rem,6vw,2.3rem);
+  margin:10px 0 14px;color:#fff;line-height:1.1}
+.rows{display:grid;gap:10px}
+.row{display:grid;grid-template-columns:104px 1fr;gap:10px;align-items:baseline;
+  padding-top:10px;border-top:1px dashed rgba(246,239,220,.3)}
+.tag{font-family:'Bungee',cursive;font-size:.7rem;letter-spacing:.08em;padding:3px 8px;border-radius:3px;
+  text-align:center;color:var(--ink);align-self:start}
+.t-vino{background:var(--yellow)} .t-cock{background:var(--pink);color:#fff}
+.t-zero{background:var(--cyan)}
+.row p{font-size:1.02rem}
+.row em{color:var(--yellow);font-style:normal}
+
+.welcome{border-color:var(--pink);background:linear-gradient(160deg,#2a1042,#16123a)}
+
+/* dress code / polaroids */
+.polas{display:flex;flex-wrap:wrap;gap:22px;justify-content:center;margin:20px 0 10px}
+.pola{width:min(250px,86%);background:var(--cream);color:var(--ink);padding:14px 14px 18px;
+  box-shadow:0 8px 20px rgba(0,0,0,.6)}
+.pola:nth-child(1){transform:rotate(-3deg)} .pola:nth-child(2){transform:rotate(2deg)} .pola:nth-child(3){transform:rotate(-1.5deg)}
+.pola .pic{aspect-ratio:1;display:grid;place-items:center;font-size:4rem;border:2px solid var(--ink)}
+.pola:nth-child(1) .pic{background:linear-gradient(135deg,var(--pink),var(--yellow))}
+.pola:nth-child(2) .pic{background:linear-gradient(135deg,var(--cyan),#6a5cff)}
+.pola:nth-child(3) .pic{background:linear-gradient(135deg,var(--green),var(--yellow))}
+.pola p{font-family:'Permanent Marker',cursive;text-align:center;margin-top:10px;font-size:1.1rem}
+
+/* playlist marquee */
+.marquee{overflow:hidden;white-space:nowrap;background:var(--pink);color:#fff;border-block:3px solid #fff;
+  font-family:'Bungee',cursive;padding:8px 0;margin:46px 0 0}
+.marquee span{display:inline-block;padding-left:100%;animation:scroll 28s linear infinite}
+@keyframes scroll{to{transform:translateX(-100%)}}
+
+/* QR */
+.share{text-align:center;padding:40px 18px 20px}
+.share h2{font-family:'Permanent Marker',cursive;font-weight:400;color:var(--cyan);font-size:1.8rem;margin-bottom:12px}
+.share img{width:170px;height:170px;background:#fff;padding:8px;border:4px solid var(--cream);image-rendering:pixelated}
+
+footer{text-align:center;padding:30px 18px 50px;font-size:.85rem;opacity:.8}
+footer b{font-family:'Bungee',cursive;font-weight:400;color:var(--yellow)}
+
+@media(max-width:520px){
+  .row{grid-template-columns:1fr;gap:4px}
+  .tag{justify-self:start}
+  .bullet{width:46px;height:46px;font-size:1.3rem}
+}
+@media(prefers-reduced-motion:reduce){h1,.marquee span{animation:none}}
+</style>
+</head>
+<body>
+
+<div class="checker"></div>
+
+<header>
+  <div class="eyebrow">★ NEW YORK CITY · EST. 1995 ★</div>
+  <h1>Christmas<span>in New York</span></h1>
+  <div class="tagline">Cena di Natale 2026 · “a Manhattan Christmas”</div><br>
+  <div class="ticket">SABATO 19 DICEMBRE · SERA
+    <small>Admit all · 5 portate · nessuna prenotazione, solo fame</small></div>
+
+  <!-- skyline -->
+  <svg class="skyline" viewBox="0 0 900 200" role="img" aria-label="Skyline di New York">
+    <defs>
+      <linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1a5e"/><stop offset="1" stop-color="#0d0b1a"/></linearGradient>
+    </defs>
+    <g fill="url(#g)" stroke="#ff2e93" stroke-width="1.5">
+      <rect x="0" y="120" width="60" height="80"/><rect x="60" y="90" width="45" height="110"/>
+      <rect x="105" y="130" width="55" height="70"/><rect x="160" y="70" width="50" height="130"/>
+      <!-- Empire State -->
+      <path d="M300 200V110h14V90h10V70h8V40h4V10h4v30h4v30h8v20h10v20h14v90z"/>
+      <rect x="215" y="105" width="75" height="95"/><rect x="390" y="100" width="55" height="100"/>
+      <!-- Chrysler -->
+      <path d="M470 200V90q10-30 30-70q20 40 30 70v110z"/>
+      <rect x="545" y="125" width="60" height="75"/><rect x="605" y="80" width="50" height="120"/>
+      <rect x="655" y="115" width="60" height="85"/><rect x="715" y="60" width="45" height="140"/>
+      <rect x="760" y="110" width="65" height="90"/><rect x="825" y="85" width="75" height="115"/>
+    </g>
+    <g fill="#ffc928" opacity=".9" id="win"></g>
+    <circle cx="820" cy="30" r="16" fill="#f6efdc" opacity=".9"/>
+  </svg>
+</header>
+
+<div class="checker" style="margin-top:-2px"></div>
+
+<main class="wrap">
+
+  <div class="sign"><div class="bullet b1">1</div><h2>Il menù della serata</h2></div>
+
+  <section class="course welcome">
+    <div class="num">APERTURA</div>
+    <h3>Arrivo ospiti</h3>
+    <div class="rows">
+      <div class="row"><span class="tag t-vino">VINO</span><p>Prosecco <em>(brut)</em></p></div>
+      <div class="row"><span class="tag t-zero">ZERO</span><p>Chinotto con arancia <em>(il prosecco no, grazie)</em></p></div>
+    </div>
+  </section>
+
+  <section class="course">
+    <div class="num">PORTATA 1</div>
+    <h3>Scrigno d’Inverno</h3>
+    <div class="rows">
+      <div class="row"><span class="tag t-cock">COCKTAIL</span><p>Americano al Chinotto</p></div>
+      <div class="row"><span class="tag t-zero">ZERO</span><p>Chinotto, arancia e rosmarino</p></div>
+    </div>
+  </section>
+
+  <section class="course">
+    <div class="num">PORTATA 2</div>
+    <h3>Polenta, Montasio e pera</h3>
+    <div class="rows">
+      <div class="row"><span class="tag t-vino">VINO</span><p>Bianco</p></div>
+    </div>
+  </section>
+
+  <section class="course">
+    <div class="num">PORTATA 3</div>
+    <h3>Vellutata di porcini e capesante</h3>
+    <div class="rows">
+      <div class="row"><span class="tag t-vino">VINO</span><p>Bianco <em>(lo stesso della portata 2)</em></p></div>
+      <div class="row"><span class="tag t-zero">ZERO</span><p>Tè freddo con limone e miele</p></div>
+    </div>
+  </section>
+
+  <section class="course">
+    <div class="num">PORTATA 4</div>
+    <h3>Braciole e sformato vegetariano</h3>
+    <div class="rows">
+      <div class="row"><span class="tag t-vino">VINO</span><p>Rosso</p></div>
+      <div class="row"><span class="tag t-cock">COCKTAIL</span><p>Boulevardier <em>(mini)</em></p></div>
+      <div class="row"><span class="tag t-zero">ZERO</span><p>Tonica al ginepro e arancia</p></div>
+    </div>
+  </section>
+
+  <section class="course">
+    <div class="num">PORTATA 5</div>
+    <h3>Rotolo Ferrero Rocher</h3>
+    <div class="rows">
+      <div class="row"><span class="tag t-vino">VINO</span><p>Rosso <em>(lo stesso della portata 4)</em></p></div>
+      <div class="row"><span class="tag t-cock">COCKTAIL</span><p>Espresso Martini alla nocciola</p></div>
+      <div class="row"><span class="tag t-zero">ZERO</span><p>Caffè shakerato</p></div>
+    </div>
+  </section>
+
+  <div class="sign"><div class="bullet b3">N</div><h2>Dress code: Manhattan ’95</h2></div>
+  <p>Cappotti lunghi, maglioni oversize, jeans a vita alta, flanelle, giacche col baveri larghi. Se hai un Walkman, portalo. Se hai una battuta alla <i>Friends</i> o alla <i>Seinfeld</i>, tienila pronta.</p>
+  <div class="polas">
+    <div class="pola"><div class="pic">🧥</div><p>Wall Street</p></div>
+    <div class="pola"><div class="pic">🛹</div><p>Greenwich Village</p></div>
+    <div class="pola"><div class="pic">☕</div><p>Central Perk</p></div>
+  </div>
+</main>
+
+<div class="marquee"><span>★ MERRY CHRISTMAS NEW YORK ★ HOT DOGS &amp; CHAMPAGNE ★ YELLOW CABS ★ 5TH AVENUE LIGHTS ★ RADIO CITY ★ SALUTE ★ CHEERS ★ BUON NATALE ★</span></div>
+
+<section class="share">
+  <h2>Passa parola, fratello</h2>
+  <img src="qr.png" alt="QR code del sito" onerror="this.style.display='none'">
+</section>
+
+<footer><b>Cena di Natale 2026</b><br>Made in Brooklyn (più o meno) · 🎄</footer>
+
+<div class="checker"></div>
+
+<script>
+// finestre luminose dello skyline
+(function(){
+  const g=document.getElementById('win'); let s='';
+  const blocks=[[5,130,50,60],[65,100,35,90],[110,140,45,50],[165,80,40,110],[220,115,65,75],[395,110,45,80],[550,135,50,55],[610,90,40,100],[660,125,50,65],[720,70,35,120],[765,120,55,70],[830,95,65,95]];
+  let seed=7;const r=()=>(seed=(seed*16807)%2147483647)/2147483647;
+  blocks.forEach(([x,y,w,h])=>{for(let i=x+6;i<x+w-4;i+=9)for(let j=y+8;j<y+h;j+=12)if(r()>.55)s+=`<rect x="${i}" y="${j}" width="4" height="5"/>`});
+  g.innerHTML=s;
+})();
+</script>
+</body>
+</html>
